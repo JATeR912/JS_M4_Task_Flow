@@ -43,8 +43,10 @@ Para dar cumplimiento a los requerimientos del módulo, el archivo `scripts.js` 
 #### 3. Flujo Asíncrono y Consumo de APIs (Fetch y Temporizadores)
 *   **Simulación de Red:** Al guardar una tarea, se utiliza un `setTimeout` de 2 segundos para simular de forma asíncrona los tiempos de espera de un servidor real antes de confirmar la inserción con un aviso en pantalla (`alert`).
 <img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/bdc53d08-e59c-48b7-b605-3660c8c11e2e" />
+
 *   **Controlador de Tiempo Límite:** Mediante un `setInterval` que se ejecuta cada 1 segundo, se calcula la diferencia en milisegundos entre la hora actual del sistema y la `fechaLimite` de cada tarea. Si el tiempo restante está en zona de riesgo (menos de 10 minutos) o expira, se modifican dinámicamente los textos y los colores de fondo de las tarjetas físicas.
 <img width="1917" height="906" alt="image" src="https://github.com/user-attachments/assets/ea003da8-ec1c-46a8-a878-1805e2add6bf" />
+
 *   **Consumo de API Externa (OpenWeatherMap):** Se implementó una función asíncrona (`async/await`) protegida por bloques `try/catch`. Realiza una petición `GET` a través de `fetch()` para obtener el estado meteorológico actual de Santiago. El código desestructura la respuesta del servidor (*Destructuring*) y evalúa la temperatura para inyectar un mensaje motivacional personalizado según el clima actual.
 <img width="1892" height="230" alt="image" src="https://github.com/user-attachments/assets/9ca737db-4d29-4d2a-8346-0a375830e5b5" />
 
