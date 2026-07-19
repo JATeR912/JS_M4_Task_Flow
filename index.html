@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <nav class="navbar bg-body-tertiary px-3">
+        <div class="container-fluid">
+            <a class="navbar-brand">TF</a>
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalTarea">
+        Nueva Tarea
+        </button>
+        </div>
+    </nav>
+
+    <section id="titulo" class="container-fluid p-5">
+        <div class="row align-items-center justify-content-between g-3">
+            <div class="col-12 col-md-7">
+                <h1 id="tituloPrincipal" class="mb-1">Task Flow</h1>
+                <p class="mb-0 text-secondary">Bienvenido a tu lista de tareas:</p>
+            </div>
+            
+            <div class="col-12 col-md-4">
+                <label for="inputInteractivo" class="form-label small text-secondary mb-1">🔍 Filtrar tareas:</label>
+                <input type="text" id="inputInteractivo" class="form-control form-control-sm" placeholder="Escribe el nombre de una tarea...">
+            </div>
+        </div>
+    </section>
+
+    <section id="tareas" class="container-fluid mb-5 px-5">
+        <p id="mensajeVacio" class="text-center text-muted py-5">
+        Buscando tareas...
+        </p>
+        <div id="contenedorTareas" class="d-flex flex-column gap-3">
+            <!-- Para mostrar las tareas con JS -->
+        </div>
+    </section>
+
+    <section id="zonaApi" class="container-fluid px-5 my-4">
+        <div class="p-3 bg-light rounded border">
+            <h6 class="text-primary mb-1">🌤️ Estado del Clima (API de Red Externa):</h6>
+            <p id="textoApi" class="text-secondary mb-0">Cargando datos meteorológicos asincrónicos...</p>
+        </div>
+    </section>
+
+    <!-- Modal para formulario agregar tareas -->
+    <div class="modal fade" id="modalTarea" tabindex="-1" aria-labelledby="modalTareaLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="modalTareaLabel">Agregar Nueva Tarea</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+            <form id="formNuevaTarea">
+            <div class="mb-3">
+                <label for="inputNombre" class="form-label">Nombre de la tarea</label>
+                <input type="text" class="form-control" id="inputNombre" required placeholder="Ej. Estudiar APIs">
+            </div>
+            <div class="mb-3">
+                <label for="inputDescripcion" class="form-label">Descripción de la tarea</label>
+                <input type="text" class="form-control" id="inputDescripcion" required placeholder="Ej. Estudiar APIs para el proyecto final del modulo 4">
+            </div>
+            <div class="mb-3">
+                <label for="inputFechaLimite" class="form-label">Fecha y hora límite</label>
+                <input type="datetime-local" class="form-control" id="inputFechaLimite" required>
+            </div>
+            <div class="modal-footer px-0 pb-0">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                <button type="submit" class="btn btn-success">Guardar Tarea</button>
+            </div>
+            </form>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <footer class="bg-light text-center mt-auto py-3">
+        <small class="text-muted">@TaskFlow 2026</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script type="module" src="./assets/js/scripts.js"></script>
+</body>
+</html>
