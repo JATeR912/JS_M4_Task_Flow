@@ -9,6 +9,14 @@ TaskFlow es una aplicación web interactiva para gestionar tareas. Te permite or
 *   **Control de Tiempo Límite:** Alerta visual en las tarjetas (cambio de color) cuando quedan menos de 10 minutos o cuando el tiempo de entrega ha finalizado.
 *   **Clima Inteligente:** Conexión en vivo con OpenWeatherMap para mostrar la temperatura actual de Santiago y consejos personalizados.
 *   **Persistencia Local:** Las tareas no se borran; se quedan guardadas de forma segura en el navegador (`localStorage`).
+<img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/be109a0d-f35a-4062-9b97-cc51cbc363e8" />
+<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/5c6d4f11-9615-461b-b507-8032d81ba586" />
+<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/bdc53d08-e59c-48b7-b605-3660c8c11e2e" />
+<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/fd815f02-a6fe-4695-ac5c-16ac21589dce" />
+<img width="1917" height="906" alt="image" src="https://github.com/user-attachments/assets/ea003da8-ec1c-46a8-a878-1805e2add6bf" />
+
+
+
 
 ## 🛠️ Tecnologías utilizadas
 
